@@ -1,0 +1,54 @@
+---
+layout: default
+---
+{% assign h = site.data.home %}
+<div class="banner"><div class="in">
+  <div>
+    <h1>{{ h.headline }}</h1>
+    <p>{{ h.intro }}</p>
+    <a class="btn" href="{{ h.button.url | relative_url }}">{{ h.button.text }}</a>
+  </div>
+  <figure>
+    <img src="{{ h.map | relative_url }}" alt="{{ h.map_caption }}">
+    <figcaption>{{ h.map_caption }}</figcaption>
+  </figure>
+</div></div>
+
+<div class="in cols">
+  {% for c in h.columns %}
+  <section>
+    <h2>{{ c.title }}</h2>
+    <ul>
+      {% for l in c.links %}
+      {% assign u = l.url %}{% unless u contains '://' %}{% assign u = l.url | relative_url %}{% endunless %}
+      <li><a href="{{ u }}">{{ l.text }}</a>{% if l.note %}, {{ l.note }}{% endif %}</li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+</div>
+
+<div class="in lists">
+  <section>
+    <h2>News</h2>
+    <ul class="dated">
+      {% for p in site.posts limit: 4 %}
+      <li><time>{{ p.date | date: '%-d %B %Y' }}</time><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>
+      {% endfor %}
+    </ul>
+    <p class="more"><a href="{{ '/news/' | relative_url }}">All news</a></p>
+  </section>
+  <section>
+    <h2>Recent publications</h2>
+    <ul class="dated">
+      {% for p in h.publications %}
+      <li><time>{{ p.venue }}</time><a href="{{ p.url }}">{{ p.title }}</a></li>
+      {% endfor %}
+    </ul>
+    <p class="more"><a href="{{ '/publications/' | relative_url }}">All publications</a></p>
+  </section>
+</div>
+
+<div class="in prose about">
+  {{ content }}
+</div>

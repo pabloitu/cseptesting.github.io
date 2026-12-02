@@ -1,18 +1,14 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
 layout: home
-title: Collaboratory for the Study of Earthquake Predictability (CSEP)
+title: Home
 ---
 
-### Introduction
+## About CSEP
 
 The Collaboratory for the Study of Earthquake Predictability (CSEP) supports an international effort to rigorously evaluate earthquake forecasting models and conduct forecast testing experiments. This unique collaboration between researchers accelerates progress in earthquake predictability research by collectively defining with forecast modelers, societal stakeholders and governmental institutions the environment and objectives of earthquake forecasting experiments. CSEP hosts a virtual, distributed laboratory (collaboratory) with a cyber-infrastructure adequate to support a global program of research on earthquake predictability. This earthquake system science approach seeks to provide answers to the questions (1) How should scientific forecasting experiments be conducted and evaluated? and (2) What is the intrinsic predictability of the earthquake rupture process?
 
-![CSEP Testing Regions and Research Groups](/assets/images/csep_map.jpg)
 
-### Mission
+## Mission
 
 - Promote research on earthquake predictability through the SCEC program and its global partnerships.
 
@@ -20,7 +16,7 @@ The Collaboratory for the Study of Earthquake Predictability (CSEP) supports an 
 
 - Reduce the controversy surrounding earthquake prediction through a collaboratory infrastructure to support a wide range of scientific forecasting experiments.
 
-### Objectives
+## Objectives
 
 - Establish rigorous procedures for registering and evaluating earthquake forecasting experiments.
 
@@ -32,7 +28,7 @@ The Collaboratory for the Study of Earthquake Predictability (CSEP) supports an 
 
 - Accommodate experiments involving fault systems in various geographic and tectonic environments.
 
-### Research Priorities
+## Research Priorities
 
 CSEP is actively working to curate a comprehensive data set including all earthquake forecasts and their evaluations. This data set represents the culmination of the first decade of CSEP activities. In addition, some topics of current research include:
 
@@ -44,7 +40,7 @@ CSEP is actively working to curate a comprehensive data set including all earthq
 
 4. New earthquake forecasting algorithms. CSEP always welcomes the development of new forecasting algorithms. If you are a scientist interested in participating in CSEP please contact us.
 
-### Select Publications
+## Select Publications
 
 - Bird, P., and C. Kreemer (2015), Revised tectonic forecast of global shallow seismicity based on version 2.1 of the Global Strain Rate Map, Bull. Seismol. Soc. Am, 105(1), 152-166 plus electronic supplements, doi: 10.1785/0120140129. [SCEC Contribution 6091][scec-pub-6091]
 
