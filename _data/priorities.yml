@@ -1,4 +1,8 @@
-- <b>Evaluation procedures for fault-based forecasting models.</b> UCERF3 generates earthquake probabilities for California on a fault-by-fault basis. While this fault-based approach is favorable for seismic hazard analysis, evaluating the performance of such models poses challenges, and new techniques are being developed to assess fault-based models such as UCERF3.
-- <b>Evaluation procedures for simulation-based forecast models.</b> Most forecast-evaluation theory developed for CSEP prioritizes models that provide expected earthquake rates. To evaluate all types of forecasting models, researchers are working on the requirements for evaluating forecasts specified as synthetic earthquake catalogs.
-- <b>Capabilities to support ensemble models.</b> Ensemble modeling combines several models in the hope of improving their predictive capabilities compared to a single forecast, and requires advanced statistical techniques that are in development by the CSEP working group.
-- <b>New earthquake forecasting algorithms.</b> CSEP always welcomes the development of new forecasting algorithms. Scientists interested in participating are welcome to get in touch.
+- t: Simulation-based forecasts
+  x: Tests for forecasts given as synthetic earthquake catalogs, not only as expected rates.
+- t: Ensemble models
+  x: Statistical methods to combine several forecasting models into one forecast.
+- t: New forecasting algorithms
+  x: CSEP welcomes new forecasting models. Researchers interested in taking part can get in touch through GitHub.
+- t: Fault-based models
+  x: Procedures to evaluate fault-based forecasts such as UCERF3, used in seismic hazard analysis.
