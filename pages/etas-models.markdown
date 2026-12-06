@@ -3,7 +3,14 @@ layout: page
 title: ETAS and ETASV1.1 Models
 permalink: /etas-models/
 math: true
+section: forecasts
+parent:
+  title: Forecasts
+  url: /forecasts/
+eyebrow: California next-day forecast database
 ---
+
+
 
 These versions of the Epidemic-Type Aftershock Sequence (ETAS) model are described in details in [Zhuang (2011)](https://link.springer.com/article/10.5047/eps.2010.12.010). Both models consider a spatially varying background rate (constant in time), and a space triggering function that depends on the magnitude of the parent event, so that larger earthquakes produce aftershocks in a larger area.
 
@@ -15,4 +22,4 @@ The parameters mu, alpha, K, c, p, a, b of the ETAS model were calibrated with m
 
 # Downloads
 
-[ETAS 1-day forecasts from 1 August 2007 to 30 August 2018 (5.82GB)](https://g-3a9041.a78b8.36fe.data.globus.org/csep/csep1/files/ETAS_1day.hdf5)
+[ETAS 1-day forecasts from 1 August 2007 to 30 August 2018 (5.82GB)](https://g-3a9041.a78b8.36fe.data.globus.org/csep/csep1/files/one_day_models/ETAS_1day.hdf5)

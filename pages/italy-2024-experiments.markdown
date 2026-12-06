@@ -1,12 +1,15 @@
 ---
-layout: page
-title: Italy Forecasting Experiment – Open Call for modelers
+layout: experiment
+section: experiments
+key: italy-open
+title: Italy Forecasting Experiment
 permalink: /italy-2024-forecasting-experiment/
 ---
 
+
+
 # Preface
 
-![Italy map]({{"/assets/images/italy_map-1.png" | relative_url }}){: style="float: left; margin-right: 15px;" width="300" }
 
 "Experiments are the only means of knowledge at our disposal. The rest is poetry, imagination"
 

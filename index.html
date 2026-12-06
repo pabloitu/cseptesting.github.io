@@ -1,0 +1,156 @@
+---
+layout: default
+title: Home
+---
+
+  <section class="hero">
+    <img src="{{ site.baseurl }}/assets/images/hero.jpg" alt="" data-hero>
+    <div class="wrap">
+      <a class="ann" href="https://doi.org/10.1038/s41467-026-76243-7"><b>New</b>How well did 27 forecasting models do in California? Results in Nature Communications →</a>
+      <span class="eyebrow">Collaboratory for the Study of Earthquake Predictability</span>
+      <h1>Better earthquake forecasts through open testing</h1>
+      <p class="lead">CSEP is a global community of scientists dedicated to improving earthquake forecasting research, through open science and shared tools.</p>
+      <div class="btns"><a class="btn pri" href="{{ '/about/#how' | relative_url }}">Read the testing standards</a><a class="btn" href="{{ '/italy-2024-forecasting-experiment/' | relative_url }}">Join an experiment</a></div>
+      <div class="tri"><span>Prospective</span><span>Transparent</span><span>Reproducible</span></div>
+    </div>
+    <span class="credit">M5+ earthquakes 1976–2025: USGS ComCat</span>
+  </section>
+
+  <div class="wrap">
+    <div class="box">
+      <div><span class="eyebrow">Community</span><h2>A centre without walls</h2><p>Research groups and testing centres in North America, Europe, Asia and the Pacific share data, models and code.</p><a href="{{ '/about/#institutions' | relative_url }}">People and institutions →</a></div>
+      <div><span class="eyebrow">Method</span><h2>Open, rigorous methods</h2><p>Every forecast is fixed before the test starts, then compared with the earthquakes that follow, using the same data and tests for all.</p><a href="{{ '/about/#how' | relative_url }}">Testing standards →</a></div>
+      <div><span class="eyebrow">Purpose</span><h2>Evidence, not controversy</h2><p>Independent tests show which forecasts work, so agencies and the public can rely on evidence instead of claims.</p><a href="{{ '/experiments/' | relative_url }}">Experiments and results →</a></div>
+    </div>
+
+    <section class="sec" id="news" aria-labelledby="nw-h">
+      <div class="sh"><h2 id="nw-h">Latest news</h2><a href="{{ '/news/' | relative_url }}">All news and posts →</a></div>
+      <div class="posts" data-posts></div>
+    </section>
+
+    <div class="pn sec">
+      <section class="primer" aria-labelledby="pr-h">
+        <span class="eyebrow">Earthquake forecasting in brief</span>
+        <h2 id="pr-h">What can science say about the next earthquake?</h2>
+        <div class="qtabs" role="tablist" aria-label="Questions" data-q></div>
+        <div class="ans" role="tabpanel" data-a></div>
+      </section>
+      <section class="inv"><h2>Get involved</h2>
+        <div class="cards one">
+          <a class="card" href="{{ '/italy-2024-forecasting-experiment/' | relative_url }}"><span class="src">Open call</span>Italy Forecasting Experiment</a>
+          <a class="card" href="{{ '/experiments/' | relative_url }}"><span class="src">Results</span>Experiment dashboards: live results</a>
+          <a class="card" href="{{ '/forecasts/' | relative_url }}"><span class="src">Data</span>California next-day forecast archive</a>
+          <a class="card" href="https://github.com/cseptesting/floatcsep"><span class="src">Software</span><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>Contribute to floatCSEP</a>
+          <a class="card" href="{{ '/about/#contact' | relative_url }}"><span class="src">Community</span>Contact the working group</a>
+        </div>
+      </section>
+    </div>
+
+    <section class="sec" id="regions" aria-labelledby="rg-h">
+      <div class="sh"><h2 id="rg-h">Testing regions</h2><span class="eyebrow">Select a region</span></div>
+      <div class="reg">
+        <div class="mapbox" data-map><img src="{{ site.baseurl }}/assets/images/seis.jpg" alt="World map of M5+ earthquakes, 1976 to 2025, with CSEP testing regions outlined" width="2400" height="1097" data-seis></div>
+        <div class="rside">
+          <div class="rlist" data-rl></div>
+          <div class="rinfo" data-ri aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="software"><div class="sh"><h2>Evaluate a forecast with pyCSEP</h2><a href="https://docs.cseptesting.org">Tutorials →</a></div>
+      <div class="sw2">
+        <pre class="code" data-code></pre>
+        <div class="tools">
+          <div><h3><a href="https://docs.cseptesting.org">pyCSEP</a> <span class="st">v0.8.2</span></h3><p>The reference implementation of CSEP forecast formats, catalogues and statistical tests.</p><p class="links"><a href="https://docs.cseptesting.org"><svg class="ico" aria-hidden="true"><use href="#i-readthedocs"/></svg>Docs</a><a href="https://github.com/cseptesting/pycsep"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a><a href="https://pypi.org/project/pycsep/"><svg class="ico" aria-hidden="true"><use href="#i-pypi"/></svg>PyPI</a></p></div>
+          <div><h3><a href="https://floatcsep.readthedocs.io">floatCSEP</a> <span class="st">v0.6.1</span></h3><p>Deploys complete, reproducible forecasting experiments, from models to reports.</p><p class="links"><a href="https://floatcsep.readthedocs.io"><svg class="ico" aria-hidden="true"><use href="#i-readthedocs"/></svg>Docs</a><a href="https://github.com/cseptesting/floatcsep"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a><a href="https://pypi.org/project/floatcsep/"><svg class="ico" aria-hidden="true"><use href="#i-pypi"/></svg>PyPI</a></p></div>
+          <p class="ver"><a href="https://github.com/cseptesting"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>github.com/cseptesting</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec"><div class="sh"><h2>Further reading</h2><a href="{{ '/publications/' | relative_url }}">All publications →</a></div><div class="reads" data-reads></div></section>
+  </div>
+
+<script>
+
+const src={
+ usgs:["USGS","Can you predict earthquakes?","https://www.usgs.gov/faqs/can-you-predict-earthquakes"],
+ usgs2:["USGS","What is the difference between earthquake early warning, forecasts, probabilities and prediction?","https://www.usgs.gov/faqs/what-difference-between-earthquake-early-warning-earthquake-forecasts-earthquake-probabilities"],
+ jordan:["Jordan · SRL 2006","Earthquake predictability, brick by brick","https://doi.org/10.1785/gssrl.77.1.3"],
+ icef:["ICEF · Annals of Geophysics 2011","Operational earthquake forecasting: state of knowledge and guidelines for utilization","https://doi.org/10.4401/ag-5350"],
+ mizrahi:["Mizrahi et al. · Reviews of Geophysics 2024","Developing, testing, and communicating earthquake forecasts: current practices and future directions","https://doi.org/10.1029/2023RG000823"],
+ bayona:["Bayona et al. · Nature Communications 2026","Select earthquake forecasting models demonstrate consistency with prospective decadal observations in California","https://doi.org/10.1038/s41467-026-76243-7"],
+ schor:["Schorlemmer et al. · SRL 2018","The Collaboratory for the Study of Earthquake Predictability: achievements and priorities","https://doi.org/10.1785/0220180053"]
+};
+const qa=[
+ ["Can earthquakes be predicted?","No method has yet shown that it can reliably predict the date, place and size of a future large earthquake. But earthquakes cluster: one earthquake makes others more likely nearby. This lets scientists estimate probabilities, and CSEP measures how good those estimates are.",["usgs","icef"]],
+ ["Forecast or prediction?","A prediction says that an earthquake will or will not happen. A forecast gives a probability that earthquakes will happen in a given region and time window. Alarm-based forecasts sit in between: they flag places and times where earthquakes are more likely. CSEP mostly tests probability forecasts, but the same rule applies to any of them: state it before the earthquakes happen, then compare.",["usgs2","icef"]],
+ ["Why test in advance?","When a model is checked against earthquakes that already happened, its authors may have tuned it to them, even without meaning to. In a prospective test the forecast is fixed first and compared with the earthquakes that come later.",["schor","jordan"]],
+ ["Who uses forecasts?","Agencies in Italy, New Zealand and the United States publish earthquake forecasts that are updated as earthquakes happen, especially after large ones. Experts recommend testing them prospectively, openly and against benchmark models.",["mizrahi","icef"]],
+ ["Do the forecasts work?","In California, 27 models issued 51,625 next-day forecasts between August 2007 and August 2018, tested against the 597 earthquakes of magnitude 3.95 or larger that followed. About 95% of the models matched the number and the magnitudes of those earthquakes, and about two-thirds matched where they happened.",["bayona"]]
+];
+const reads=[
+ ["usgs","Why no one can name the time, place and size of the next large earthquake, and what probabilities can tell us instead."],
+ ["schor","What CSEP achieved in its first decade, and its priorities for the next."],
+ ["jordan","An early essay by Thomas Jordan on earthquake predictability, from the year CSEP began."],
+ ["mizrahi","How Italy, New Zealand and the United States run their forecasting systems, and what experts recommend."]
+];
+const regions=[
+ {k:"California",b:[71.31,22.56,4.4,7.88],t:"Next-day forecasts, 2007–2018",u:"{{ site.baseurl }}/forecasts/",d:[["Time-dependent results","{{ site.baseurl }}/experiments/california-td/"],["RELM results","{{ site.baseurl }}/experiments/relm/"]],f:[["Testing centre","Statewide California Earthquake Center (SCEC)"],["Archive","51,625 next-day forecasts from 27 models, openly available"],["Result","About 95% of the models matched the number and magnitudes of later earthquakes, and about two-thirds their locations (Bayona et al., 2026)"]]},
+ {k:"Europe",d:[["ESHM20 testing","{{ site.baseurl }}/experiments/eshm20/"]],b:[7.93,4.75,20.37,23.97],t:"European research groups",u:"{{ site.baseurl }}/about/#institutions",f:[["Groups","GFZ Potsdam, ETH Zurich, University of Bristol, INGV"],["Software","pyCSEP and floatCSEP"]]},
+ {k:"Italy",b:[12.45,19.18,5.54,8.16],st:"Open call",t:"Italy Forecasting Experiment",u:"{{ site.baseurl }}/italy-2024-forecasting-experiment/",d:[["Live results","{{ site.baseurl }}/experiments/italy-td/","preliminary"],["Italy 2010 results","{{ site.baseurl }}/experiments/italy-2010/"]],f:[["Since","Prospective testing began on 1 August 2009"],["Now","A new experiment is open and accepts models"],["Partners","INGV, University of Naples Federico II, GFZ"]]},
+ {k:"China",b:[28.92,15.21,17.57,24.51],t:"China testing region",u:"{{ site.baseurl }}/about/#institutions",f:[["Partners","Institute of Earthquake Forecasting and China Earthquake Networks Center, China Earthquake Administration"],["Reference","Zhang et al. (2024), CSEP2.0 in China"]]},
+ {k:"Japan",b:[43.24,19.85,6.76,15.05],t:"CSEP-Japan",u:"{{ site.baseurl }}/about/#institutions",f:[["Testing centre","Earthquake Research Institute, University of Tokyo"]]},
+ {k:"New Zealand",b:[53.67,74.78,4.25,10.22],t:"New Zealand testing centre",u:"{{ site.baseurl }}/about/#institutions",d:[["Live results","{{ site.baseurl }}/experiments/nz-ti/","preliminary"]],f:[["Testing centre","Earth Sciences New Zealand (formerly GNS Science)"],["Since","New Zealand Earthquake Forecast Testing Centre (Gerstenberger and Rhoades, 2010)"]]}
+];
+const code=`<span class="k">import</span> csep
+<span class="k">from</span> csep.core <span class="k">import</span> poisson_evaluations <span class="k">as</span> poisson
+<span class="k">from</span> csep.utils <span class="k">import</span> datasets, time_utils
+
+<span class="c"># a five-year gridded forecast for California</span>
+start = time_utils.strptime_to_utc_datetime(<span class="s">'2006-11-12 00:00:00.0'</span>)
+end = time_utils.strptime_to_utc_datetime(<span class="s">'2011-11-12 00:00:00.0'</span>)
+forecast = csep.load_gridded_forecast(datasets.helmstetter_mainshock_fname,
+                                      start_date=start, end_date=end)
+
+<span class="c"># the earthquakes that actually happened</span>
+catalog = csep.query_comcat(start, end, min_magnitude=forecast.min_magnitude)
+catalog = catalog.filter_spatial(forecast.region)
+
+<span class="c"># did the forecast expect the right number of events?</span>
+result = poisson.number_test(forecast, catalog)`;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const $=s=>document.querySelector(s);
+const fm=d=>new Date(d+"-01T00:00:00").toLocaleDateString("en-GB",{month:"short",year:"numeric"});
+
+const posts=[
+ {d:"2026-08",tag:"Publication",t:"How well did 27 forecasting models do in California?",x:"Bayona et al. in Nature Communications: 27 models and 51,625 next-day forecasts for California, compared with the earthquakes that followed.",u:"https://doi.org/10.1038/s41467-026-76243-7",r:"Read the paper"},
+ {d:"2026-03",tag:"Preprint",t:"EarthquakeNPP: a benchmark for neural point processes",x:"Stockman et al.: benchmark datasets of California earthquake catalogues for testing neural point-process forecasts, with an ETAS model as the reference.",u:"https://arxiv.org/abs/2410.08226",r:"Read on arXiv",i:"arxiv"},
+ {d:"2026-02",tag:"Publication",t:"floatCSEP: reproducible prospective forecasting experiments",x:"Iturrieta et al. in the Journal of Open Source Software: a Python application that runs a forecasting experiment from models and catalogues to evaluation and reports.",u:"https://doi.org/10.21105/joss.09408",r:"Read the paper"},
+ {d:"2025-03",tag:"Data",t:"Ten years of next-day forecasts for California",x:"Serafini et al.: more than 50,000 daily forecasts from August 2007 to August 2018, openly available on Zenodo and readable with pyCSEP.",u:"https://zenodo.org/records/15076187",r:"View on Zenodo",i:"zenodo"}
+];
+$("[data-posts]").innerHTML=posts.map(p=>`<article class="post${p.m?" media":""}"><div class="meta"><span class="src">${esc(p.tag)}</span><time datetime="${p.d}">${fm(p.d)}</time></div><h3><a href="${p.u}">${esc(p.t)}</a></h3><p>${esc(p.x)}</p><a class="rd" href="${p.u}">${p.i?`<svg class="ico${p.i=="zenodo"?" zw":""}" aria-hidden="true"><use href="#i-${p.i}"/></svg>`:""}${esc(p.r)} →</a></article>`).join("");
+$("[data-code]").innerHTML=code;
+$("[data-reads]").innerHTML=reads.map(([k,d])=>{const[s,t,u]=src[k];return`<a class="read" href="${u}"><span class="src">${esc(s)}</span><h3>${esc(t)}</h3><p>${esc(d)}</p></a>`}).join("");
+
+const qt=$("[data-q]"),qa_=$("[data-a]");
+qt.innerHTML=qa.map((q,i)=>`<button role="tab" id="q-${i}" data-i="${i}">${esc(q[0])}</button>`).join("");
+function showQ(i){qt.querySelectorAll("button").forEach((b,j)=>{b.setAttribute("aria-selected",i==j);b.tabIndex=i==j?0:-1});const[,a,ks]=qa[i];
+ qa_.setAttribute("aria-labelledby","q-"+i);
+ qa_.querySelectorAll(".pane").forEach((d,j)=>{d.hidden=false;d.classList.toggle("off",i!=j);d.setAttribute("aria-hidden",i!=j)})}
+qa_.innerHTML=qa.map(([,a,ks])=>`<div class="pane"><p>${esc(a)}</p><p class="more">Sources: ${ks.map(k=>`<a href="${src[k][2]}">${esc(src[k][1])}</a> <span class="src">${esc(src[k][0])}</span>`).join(" · ")}</p></div>`).join("");
+qt.addEventListener("click",e=>{const b=e.target.closest("button");if(b)showQ(+b.dataset.i)});
+qt.addEventListener("keydown",e=>{const n=qa.length,c=+document.activeElement.dataset.i;let j=e.key=="ArrowRight"?(c+1)%n:e.key=="ArrowLeft"?(c+n-1)%n:-1;if(j>=0){showQ(j);qt.children[j].focus()}});
+showQ(0);
+
+const mp=$("[data-map]"),rl=$("[data-rl]"),ri=$("[data-ri]");
+mp.insertAdjacentHTML("beforeend",regions.map((r,i)=>`<button class="rbox" data-r="${i}" style="left:${r.b[0]}%;top:${r.b[1]}%;width:${r.b[2]}%;height:${r.b[3]}%" aria-label="${esc(r.k)}"><span>${esc(r.k)}</span></button>`).join(""));
+rl.innerHTML=regions.map((r,i)=>`<button data-r="${i}">${esc(r.k)}</button>`).join("");
+function showR(i){const r=regions[i];document.querySelectorAll("[data-r]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.r==i));
+ ri.innerHTML=`<span class="src">${esc(r.k)}</span>${r.st?`<span class="st live">${esc(r.st)}</span>`:""}<h3>${esc(r.t)}</h3><dl>${r.f.map(([a,b])=>`<div><dt>${esc(a)}:</dt> <dd>${esc(b)}</dd></div>`).join("")}</dl>${r.d?`<div class="dash">${r.d.map(([l,u,n],j)=>`<a class="btn${j?"":" pri"}" href="${u}">${esc(l)}${n?` <span class="pre">${esc(n)}</span>`:""}</a>`).join("")}</div>`:""}<a class="more" href="${r.u}">About ${esc(r.k)} →</a>`}
+$("#regions").addEventListener("click",e=>{const b=e.target.closest("[data-r]");if(b)showR(+b.dataset.r)});
+showR(2);
+
+$("[data-hero]").style.opacity=.34;
+
+</script>
