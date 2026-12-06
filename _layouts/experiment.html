@@ -21,7 +21,7 @@ T.addEventListener("click",e=>{const a=e.target.closest("[data-t]");if(a){e.prev
 const h=location.hash.slice(1);if(["forecasts","results","catalogs"].includes(h))go(h);
 let last=0,ro=null,mo=null,msg=false;
 const fit=v=>{v=Math.ceil(+v);if(!(v>300)||v>20000||Math.abs(v-last)<4)return;last=v;f.style.height=v+"px"};
-const hook=()=>{try{const d=f.contentDocument;if(!d||!d.documentElement)return;const H=()=>msg||fit(Math.max(d.documentElement.scrollHeight,d.body?d.body.scrollHeight:0));H();
+const hook=()=>{try{const d=f.contentDocument;if(!d||!d.documentElement)return;const H=()=>{if(msg||!d.body)return;const cs=getComputedStyle(d.body);fit(d.body.getBoundingClientRect().height+parseFloat(cs.marginTop)+parseFloat(cs.marginBottom))};H();
 if(ro)ro.disconnect();if(mo)mo.disconnect();ro=new ResizeObserver(H);ro.observe(d.documentElement);if(d.body)ro.observe(d.body);mo=new MutationObserver(H);mo.observe(d.body||d.documentElement,{childList:true,subtree:true});setTimeout(H,800);setTimeout(H,2500)}catch(err){f.removeAttribute("scrolling")}};
 f.addEventListener("load",()=>{last=0;hook()});
 addEventListener("message",ev=>{const m=ev.data;if(ev.source===f.contentWindow&&m&&m.type==="csep-viewer-height"){msg=true;fit(m.height)}});
