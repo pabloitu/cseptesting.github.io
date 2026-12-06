@@ -5,8 +5,8 @@
   t: 'Iturrieta, P., Savran, W. H. , Herrmann, M., Bayona, J. A. , Gerstenberger, M. C., Graham, K., Maechling, P. J. Marzocchi, W., Mizrahi, L., Schorlemmer, D., Serafini, F., Silva, F., and Werner M. J. (2026). floatCSEP: An application to deploy and conduct reproducible prospective earthquake forecasting experiments. <em>Journal of Open Source Software</em>, 11(118), 9408,'
   u: https://doi.org/10.21105/joss.09408
 - y: '2026'
-  t: 'Stockman, S., Daniel, J., Werner, M. J., (2026) EarthquakeNPP: Benchmark datasets for Earthquake Forecasting with Neural Point Processes. <em>TMLR</em> (2026)'
-  u: https://openreview.net/pdf?id=dIcNAg6ZuZ
+  t: 'Stockman, S., Lawson, D. J., & Werner, M. J. EarthquakeNPP: A benchmark for earthquake forecasting with neural point processes. <em>arXiv preprint</em> arXiv:2410.08226'
+  u: https://arxiv.org/abs/2410.08226
 - y: '2026'
   t: Serafini, F., Mizrahi, L., Han, M., Bayliss, K., Iturrieta, P., Bayona, J. A., Naylor, M., & Werner, M. J. (2026). Exploring new statistical metrics to evaluate the magnitude distribution of earthquake forecasting models. <em>Geophysical Journal International</em>, 247(3), ggag419
   u: https://doi.org/10.1093/gji/ggag419
