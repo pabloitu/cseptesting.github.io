@@ -28,6 +28,6 @@ addEventListener("message",ev=>{const m=ev.data;if(ev.source===f.contentWindow&&
 })();
 </script>
 {% else %}
-<div class="art">{{ content }}</div>
+<div class="art" style="max-width:none">{{ content }}</div>
 {% endif %}
 </div>
