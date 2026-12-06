@@ -687,3 +687,6 @@ pre.sh span{display:inline!important}
 .iss summary{cursor:pointer;font-weight:600}.iss summary .src{margin-left:8px;font-weight:500}.iss ol{margin:10px 0 0;padding-left:22px;display:grid;gap:8px;font-size:15px}
 .flag{font-size:13px;color:#7a5a00;background:#fbf3dc;border-left:3px solid var(--ochre);padding:8px 12px;margin:10px 0}
 .mnav a.cur,.mnav .dd>a.cur{border-color:var(--ochre)}
+
+.au{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;color:var(--mute);margin-top:6px}.au img{width:28px;height:28px;border-radius:50%;object-fit:cover;filter:grayscale(1);box-shadow:0 0 0 1px var(--rule)}.au img.glb{filter:none;box-shadow:none}
+.post .au{margin:2px 0 0}
