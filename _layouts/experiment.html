@@ -1,0 +1,26 @@
+---
+layout: default
+section: experiments
+---
+{% assign e = site.data.experiments | where: "k", page.key | first %}
+<div class="wrap">
+<p class="crumb"><a href="{{ '/' | relative_url }}">Home</a> / <a href="{{ '/experiments/' | relative_url }}">Experiments</a> / {{ e.t }}</p>
+<div class="row" style="margin-bottom:6px"><span class="src">{{ e.r }}</span><span class="chip {{ e.c }}">{{ e.st }}</span><span class="src">{{ e.g }}</span></div>
+<h1 class="pt">{{ e.t }}: {{ e.s }}</h1>
+{% if e.viewer %}
+<p class="intro">{{ e.x }}</p>
+{% if e.ref %}<p class="refs">Reference{% if e.ref.size > 1 %}s{% endif %}: {% for r in e.ref %}{{ r.t }}, <a href="https://doi.org/{{ r.doi }}">doi:{{ r.doi }}</a>{% unless forloop.last %}; {% endunless %}{% endfor %}</p>{% endif %}
+{% if e.v %}<p class="vw"><b>In the viewer:</b> {{ e.v }}</p>{% endif %}
+<div class="vt" data-tabs><a href="#experiment" data-t="experiment" class="on">Overview</a><a href="#forecasts" data-t="forecasts">Forecasts</a><a href="#results" data-t="results">Results</a><a href="#catalogs" data-t="catalogs">Catalogs</a><a class="fs" href="{{ e.viewer }}" target="_blank" rel="noopener" data-full>Open full experiment ↗</a></div>
+<div class="frame"><iframe src="{{ e.viewer }}?embed=1&theme=light#/experiment" title="{{ e.t }} experiment viewer" loading="lazy" data-frame></iframe></div>
+<p class="note">Viewer: <a href="{{ e.viewer }}">{{ e.viewer }}</a></p>
+<script>
+(()=>{const B="{{ e.viewer }}",f=document.querySelector("[data-frame]"),full=document.querySelector("[data-full]"),T=document.querySelector("[data-tabs]");
+const go=t=>{T.querySelectorAll("[data-t]").forEach(a=>a.classList.toggle("on",a.dataset.t==t));f.src=B+"?embed=1&theme=light#/"+t;full.href=B+"#/"+t};
+T.addEventListener("click",e=>{const a=e.target.closest("[data-t]");if(a){e.preventDefault();history.replaceState(null,"","#"+a.dataset.t);go(a.dataset.t)}});
+const h=location.hash.slice(1);if(["forecasts","results","catalogs"].includes(h))go(h)})();
+</script>
+{% else %}
+<div class="art">{{ content }}</div>
+{% endif %}
+</div>

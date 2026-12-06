@@ -1,32 +1,11 @@
-<div class="topbar">
-  <div class="in">
-    <a href="https://github.com/{{ site.github_username }}">GitHub</a>
-    <a href="mailto:{{ site.email }}">Contact</a>
-    <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
-  </div>
-</div>
-<header class="masthead">
-  <div class="in">
-    <a class="logo" href="{{ '/' | relative_url }}"><img src="{{ '/assets/images/logo.png' | relative_url }}" alt="{{ site.title }}"></a>
-    <input type="checkbox" id="navtoggle" class="navtoggle">
-    <label for="navtoggle" class="navbtn">Menu</label>
-    <nav class="mainnav">
-      <ul>
-        {% for item in site.data.navigation %}
-        {% assign u = item.url %}{% unless u contains '://' %}{% assign u = item.url | relative_url %}{% endunless %}
-        <li class="{% if item.subitems %}sub{% endif %}{% if page.url == item.url %} on{% endif %}">
-          <a href="{{ u }}">{{ item.title }}</a>
-          {% if item.subitems %}
-          <ul>
-            {% for s in item.subitems %}
-            {% assign v = s.url %}{% unless v contains '://' %}{% assign v = s.url | relative_url %}{% endunless %}
-            <li><a href="{{ v }}">{{ s.title }}</a></li>
-            {% endfor %}
-          </ul>
-          {% endif %}
-        </li>
-        {% endfor %}
-      </ul>
-    </nav>
-  </div>
-</header>
+<header class="mast"><div class="wrap"><a class="logo" href="{{ '/' | relative_url }}"><img src="{{ '/assets/images/csep_logo.svg' | relative_url }}" alt="CSEP, Collaboratory for the Study of Earthquake Predictability" width="237" height="88"></a>
+  <nav class="mnav" aria-label="Main">{% assign s = page.section %}
+  <a href="{{ '/about/' | relative_url }}"{% if s == 'about' %} class="cur"{% endif %}>About</a>
+  <div class="dd"><a href="{{ '/experiments/' | relative_url }}" aria-haspopup="true"{% if s == 'experiments' %} class="cur"{% endif %}>Experiments ▾</a><div class="ddm">
+  {% for g in site.data.groups %}{% assign es = site.data.experiments | where: "g", g %}{% if es.size > 0 %}<span class="ddg">{{ g }}</span>{% for e in es %}<a href="{{ e.url | relative_url }}">{{ e.t }} {% if e.c == 'pre' %}<span class="chip pre">{{ e.st }}</span>{% endif %}<small>{{ e.r }} · {{ e.s }}</small></a>{% endfor %}{% endif %}{% endfor %}
+  <a class="all" href="{{ '/experiments/' | relative_url }}">All experiments →</a></div></div>
+  <a href="{{ '/forecasts/' | relative_url }}"{% if s == 'forecasts' %} class="cur"{% endif %}>Forecasts</a>
+  <a href="{{ '/software/' | relative_url }}"{% if s == 'software' %} class="cur"{% endif %}>Software</a>
+  <a href="{{ '/people/' | relative_url }}"{% if s == 'people' %} class="cur"{% endif %}>People</a>
+  <a href="{{ '/publications/' | relative_url }}"{% if s == 'publications' %} class="cur"{% endif %}>Publications</a>
+  <a href="{{ '/news/' | relative_url }}"{% if s == 'news' %} class="cur"{% endif %}>News</a></nav></div></header>
