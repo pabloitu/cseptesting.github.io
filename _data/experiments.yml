@@ -20,13 +20,13 @@
   url: /experiments/eshm20/
 - k: italy-td
   g: Completed
-  t: Italy Emilia sequence
-  s: Time-dependent models, 2012
+  t: Italy time-dependent
+  s: Pseudo-prospective daily forecasts, 2010-2021
   r: Italy
   st: Preliminary viewer
   c: pre
-  x: Time-dependent forecasting models tested during the 2012 Emilia earthquake sequence.
-  v: Three catalogue-based models (vETAS, flETAS, pETAI), 1 May to 9 August 2012, catalogue-based N, S, M and L tests.
+  x: Daily time-dependent forecasting models for Italy, tested pseudo-prospectively against the INGV catalogue from 1 January 2010 to 28 June 2021, including the 2012 Emilia and 2016 Amatrice-Norcia sequences.
+  v: Seven catalogue-based models (vETAS, flETAS, pETAI, ETES, inlabru, SimplETAS hom and non-hom), magnitude 4 and above, 4197 daily windows, catalogue-based N, S, M and L tests and cumulative information gain.
   url: /experiments/italy-td/
   viewer: https://pabloitu.github.io/csep-experiments/italy-td/
 - k: california-td
