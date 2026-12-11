@@ -8,11 +8,18 @@ title: Home
     <div class="wrap">
       <h1>Collaboratory for the Study of Earthquake Predictability</h1>
       <p class="lead">CSEP is a global community of scientists working to improve earthquake forecasting, through open testing and shared tools.</p>
+      <div class="btns"><a class="btn pri" href="{{ '/about/#how' | relative_url }}">Read the testing standards</a><a class="btn" href="{{ '/italy-2024-forecasting-experiment/' | relative_url }}">Join an experiment</a></div>
     </div>
     <span class="credit">M5+ earthquakes 1976–2025: USGS ComCat</span>
   </section>
 
   <div class="wrap">
+    <div class="box">
+      <div><span class="src">Community</span><h2>Research groups on four continents</h2><p>Research groups and testing centres in North America, Europe, Asia and the Pacific share data, models and code.</p><a href="{{ '/about/#institutions' | relative_url }}">People and institutions</a></div>
+      <div><span class="src">Method</span><h2>Open, rigorous methods</h2><p>Every forecast is fixed before the test starts, then compared with the earthquakes that follow, using the same data and tests for all.</p><a href="{{ '/about/#how' | relative_url }}">Testing standards</a></div>
+      <div><span class="src">Purpose</span><h2>Evidence, not controversy</h2><p>Independent tests show which forecasts work, so agencies and the public can rely on evidence instead of claims.</p><a href="{{ '/experiments/' | relative_url }}">Experiments and results</a></div>
+    </div>
+
     <section class="sec" id="news" aria-labelledby="nw-h">
       <h2 id="nw-h" class="sh">Latest news</h2>
       {% assign hp = site.posts | where_exp: "p", "p.short" %}
