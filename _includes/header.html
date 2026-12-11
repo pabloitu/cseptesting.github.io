@@ -3,7 +3,7 @@
   <a href="{{ '/about/' | relative_url }}"{% if s == 'about' %} class="cur"{% endif %}>About</a>
   <div class="dd"><a href="{{ '/experiments/' | relative_url }}" aria-haspopup="true"{% if s == 'experiments' %} class="cur"{% endif %}>Experiments ▾</a><div class="ddm">
   {% for g in site.data.groups %}{% assign es = site.data.experiments | where: "g", g %}{% if es.size > 0 %}<span class="ddg">{{ g }}</span>{% for e in es %}<a href="{{ e.url | relative_url }}">{{ e.t }} {% if e.c == 'pre' %}<span class="chip pre">{{ e.st }}</span>{% endif %}<small>{{ e.r }} · {{ e.s }}</small></a>{% endfor %}{% endif %}{% endfor %}
-  <a class="all" href="{{ '/experiments/' | relative_url }}">All experiments →</a></div></div>
+  <a class="all" href="{{ '/experiments/' | relative_url }}">All experiments</a></div></div>
   <a href="{{ '/forecasts/' | relative_url }}"{% if s == 'forecasts' %} class="cur"{% endif %}>Forecasts</a>
   <a href="{{ '/software/' | relative_url }}"{% if s == 'software' %} class="cur"{% endif %}>Software</a>
   <a href="{{ '/people/' | relative_url }}"{% if s == 'people' %} class="cur"{% endif %}>People</a>

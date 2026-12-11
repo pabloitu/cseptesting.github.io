@@ -7,6 +7,6 @@ section: news
 <div class="row" style="margin-bottom:6px"><span class="src">{{ page.tag }}</span><time class="src" datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%-d %b %Y' }}</time></div>
 <h1 class="pt">{{ page.title }}</h1>
 <div class="art">{% if content contains '<p' %}{{ content }}{% else %}<p>{{ page.summary }}</p>{% endif %}</div>
-<div class="lk" style="margin-top:18px">{% for l in page.links %}<a href="{{ l.url }}">{{ l.text }} →</a>{% endfor %}</div>
+<div class="lk" style="margin-top:18px">{% for l in page.links %}<a href="{{ l.url }}">{{ l.text }}</a>{% endfor %}</div>
 <p style="margin-top:28px"><a href="{{ '/news/' | relative_url }}">← All news</a></p>
 </div>
