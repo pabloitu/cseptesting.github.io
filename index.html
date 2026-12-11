@@ -31,7 +31,7 @@ title: Home
 
     <div class="pn sec">
       <section class="primer" aria-labelledby="pr-h">
-        <h2 id="pr-h">What can science say about the next earthquake?</h2>
+        <h2 id="pr-h">Earthquake forecasting: five questions</h2>
         <div class="qtabs" role="tablist" aria-label="Questions" data-q>{% for q in site.data.primer %}<button role="tab" id="q-{{ forloop.index0 }}" aria-controls="qa-{{ forloop.index0 }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}"{% unless forloop.first %} tabindex="-1"{% endunless %}>{{ q.q }}</button>{% endfor %}</div>
         <div class="ans">{% for q in site.data.primer %}
           <div class="pane{% unless forloop.first %} off{% endunless %}" role="tabpanel" id="qa-{{ forloop.index0 }}" aria-labelledby="q-{{ forloop.index0 }}"{% unless forloop.first %} aria-hidden="true"{% endunless %}><p>{{ q.a }}</p><p class="more">Sources: {% for k in q.s %}{% assign s = site.data.sources[k] %}<a href="{{ s.u }}">{{ s.t }}</a> ({{ s.s }}){% unless forloop.last %}; {% endunless %}{% endfor %}</p></div>{% endfor %}
@@ -112,7 +112,7 @@ qt.addEventListener("click",e=>{const b=e.target.closest("button");if(b)showQ(tb
 qt.addEventListener("keydown",e=>{const n=tb.length,c=tb.indexOf(document.activeElement);const j=e.key=="ArrowRight"?(c+1)%n:e.key=="ArrowLeft"?(c+n-1)%n:-1;if(j>=0){showQ(j);tb[j].focus()}});
 
 const mp=$("[data-map]"),rl=$("[data-rl]"),ri=$("[data-ri]");
-mp.insertAdjacentHTML("beforeend",regions.map((r,i)=>`<button class="rbox" data-r="${i}" style="left:${r.b[0]}%;top:${r.b[1]}%;width:${r.b[2]}%;height:${r.b[3]}%" aria-label="${esc(r.k)}"><span>${esc(r.k)}</span></button>`).join(""));
+mp.insertAdjacentHTML("beforeend",regions.map((r,i)=>`<button class="rbox" data-r="${i}" tabindex="-1" aria-hidden="true" style="left:${r.b[0]}%;top:${r.b[1]}%;width:${r.b[2]}%;height:${r.b[3]}%" aria-label="${esc(r.k)}"><span>${esc(r.k)}</span></button>`).join(""));
 rl.innerHTML=regions.map((r,i)=>`<button data-r="${i}">${esc(r.k)}</button>`).join("");
 function showR(i){const r=regions[i];document.querySelectorAll("[data-r]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.r==i));
  ri.innerHTML=`<span class="src">${esc(r.k)}</span>${r.st?`<span class="st live">${esc(r.st)}</span>`:""}<h3>${esc(r.t)}</h3><dl>${r.f.map(([a,b])=>`<div><dt>${esc(a)}:</dt> <dd>${esc(b)}</dd></div>`).join("")}</dl>${r.d?`<div class="dash">${r.d.map(([l,u,n],j)=>`<a class="btn${j?"":" pri"}" href="${u}">${esc(l)}${n?` <span class="pre">${esc(n)}</span>`:""}</a>`).join("")}</div>`:""}<a class="more" href="${r.u}">About ${esc(r.k)}</a>`}

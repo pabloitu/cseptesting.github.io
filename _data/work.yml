@@ -7,15 +7,15 @@
   - t: Serafini et al. (2025), Scientific Data
     doi: 10.1038/s41597-025-05766-3
   p:
-  - Toño Bayona, Ph.D.
+  - Toño Bayona
   - Francesco Serafini
   - Fabio Silva
-  - Pablo Iturrieta Rebolledo
-  - William H. Savran, Ph.D.
-  - Marcus Herrmann, Ph.D.
-  - Warner Marzocchi, Ph.D.
+  - Pablo Iturrieta
+  - William H. Savran
+  - Marcus Herrmann
+  - Warner Marzocchi
   - Philip J. Maechling
-  - Maximilian J. Werner, Ph.D.
+  - Maximilian J. Werner
 - t: pyCSEP and floatCSEP
   y: 2022–2026
   x: Open-source software to evaluate forecasts and run reproducible experiments.
@@ -27,21 +27,21 @@
   - t: Savran et al. (2022), SRL
     doi: 10.1785/0220220033
   p:
-  - Pablo Iturrieta Rebolledo
-  - William H. Savran, Ph.D.
-  - Marcus Herrmann, Ph.D.
-  - Toño Bayona, Ph.D.
-  - Kenny Graham, Ph.D.
+  - Pablo Iturrieta
+  - William H. Savran
+  - Marcus Herrmann
+  - Toño Bayona
+  - Kenny Graham
   - Philip J. Maechling
-  - Warner Marzocchi, Ph.D.
-  - Danijel Schorlemmer, Ph.D.
+  - Warner Marzocchi
+  - Danijel Schorlemmer
   - Francesco Serafini
   - Fabio Silva
-  - Maximilian J. Werner, Ph.D.
+  - Maximilian J. Werner
   - Khawaja Muhammad Asim
-  - Emanuele Biondini, Ph.D.
-  - David Rhoades, Ph.D.
-  - Kirsty Bayliss, Ph.D.
+  - Emanuele Biondini
+  - David Rhoades
+  - Kirsty Bayliss
 - t: Italy forecasting experiments
   y: '2024'
   x: Evaluation of the ten-year Italy experiment and the new experiment open to models.
@@ -49,14 +49,14 @@
   - t: Iturrieta et al. (2024), SRL
     doi: 10.1785/0220230247
   p:
-  - Pablo Iturrieta Rebolledo
-  - Toño Bayona, Ph.D.
-  - Maximilian J. Werner, Ph.D.
-  - Danijel Schorlemmer, Ph.D.
+  - Pablo Iturrieta
+  - Toño Bayona
+  - Maximilian J. Werner
+  - Danijel Schorlemmer
   - Matteo Taroni
   - Khawaja Muhammad Asim
-  - William H. Savran, Ph.D.
-  - Warner Marzocchi, Ph.D.
+  - William H. Savran
+  - Warner Marzocchi
 - t: Regional, global and multi-resolution models
   y: '2023'
   x: Regional versus global seismicity models in California, New Zealand and Italy, and the statistical power of spatial tests.
@@ -66,11 +66,11 @@
   - t: Khawaja et al. (2023), GJI
     doi: 10.1093/gji/ggad030
   p:
-  - Toño Bayona, Ph.D.
-  - William H. Savran, Ph.D.
-  - Pablo Iturrieta Rebolledo
-  - Kenny Graham, Ph.D.
-  - Warner Marzocchi, Ph.D.
-  - Danijel Schorlemmer, Ph.D.
-  - Maximilian J. Werner, Ph.D.
+  - Toño Bayona
+  - William H. Savran
+  - Pablo Iturrieta
+  - Kenny Graham
+  - Warner Marzocchi
+  - Danijel Schorlemmer
+  - Maximilian J. Werner
   - Khawaja Muhammad Asim

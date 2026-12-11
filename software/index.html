@@ -28,6 +28,6 @@ forecast = csep.load_gridded_forecast(datasets.helmstetter_mainshock_fname,
 catalog = csep.query_comcat(start, end, min_magnitude=forecast.min_magnitude)
 catalog = catalog.filter_spatial(forecast.region)
 result = poisson.number_test(forecast, catalog)</pre><div class="lk" style="margin-top:10px"><a href="https://docs.cseptesting.org"><svg class="ico" aria-hidden="true"><use href="#i-readthedocs"/></svg>Tutorials</a></div></section>
-<section class="sec2"><h2>Contributing</h2><p class="intro">Both packages are developed in the open, and contributions from researchers are welcome: bug reports, new tests and plots, documentation and examples. Each repository has a contributing guide.</p>
+<section class="sec2"><h2>Contributing</h2><p class="intro">Bug reports, new tests and documentation are welcome on GitHub. Each repository has a contributing guide.</p>
 <div class="lk"><a href="https://github.com/cseptesting/pycsep/blob/main/CONTRIBUTING.md"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>pyCSEP contributing guide</a><a href="https://github.com/cseptesting/floatcsep/blob/main/CONTRIBUTING.md"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>floatCSEP contributing guide</a><a href="https://github.com/cseptesting"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>github.com/cseptesting</a></div></section>
 </div>

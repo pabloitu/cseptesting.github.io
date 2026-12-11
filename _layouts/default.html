@@ -12,9 +12,10 @@
 {% feed_meta %}
 </head>
 <body>
+<a class="skip" href="#top">Skip to content</a>
 {% include icons.html %}
 {% include header.html %}
-<main id="top">{{ content }}</main>
+<main id="top" tabindex="-1">{{ content }}</main>
 {% include footer.html %}
 </body>
 </html>

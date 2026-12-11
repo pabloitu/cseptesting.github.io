@@ -23,7 +23,7 @@
   t: Italy time-dependent
   s: Pseudo-prospective daily forecasts, 2010-2021
   r: Italy
-  st: Preliminary viewer
+  st: preliminary viewer
   c: pre
   x: Daily time-dependent forecasting models for Italy, tested pseudo-prospectively against the INGV catalogue from 1 January 2010 to 28 June 2021, including the 2012 Emilia and 2016 Amatrice-Norcia sequences.
   v: Seven catalogue-based models (vETAS, flETAS, pETAI, ETES, inlabru, SimplETAS hom and non-hom), magnitude 4 and above, 4197 daily windows, catalogue-based N, S, M and L tests and cumulative information gain.
@@ -34,7 +34,7 @@
   t: California next-day
   s: January to March 2017
   r: California
-  st: Preliminary viewer
+  st: preliminary viewer
   c: pre
   x: Next-day forecasts for California, January to March 2017.
   v: Four next-day models (ETAS_DR, ETASSYN_DR, GSF_ANISO, JANUS_TV), 1 January to 31 March 2017, Poisson N, S and M tests.
@@ -45,7 +45,7 @@
   t: New Zealand long-term
   s: 2011 to 2020
   r: New Zealand
-  st: Preliminary viewer
+  st: preliminary viewer
   c: pre
   x: Long-term forecasting models for New Zealand, tested over 2011 to 2020.
   v: Two time-independent models (PPE, SUP), 2011 to 2020, Poisson N, S, M and CL tests and T-test comparisons.
